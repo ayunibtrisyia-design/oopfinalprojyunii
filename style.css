@@ -1,0 +1,192 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #d4e7ff, #f7e8ff);
+    color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #6a5af9, #7d40ff);
+    padding: 25px;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 600;
+    border-radius: 0 0 25px 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    padding: 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+/* ===== QUOTE BOX ===== */
+.quote-box {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    padding: 18px 20px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-style: italic;
+    font-weight: 300;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* ===== INPUTS ===== */
+input, textarea {
+    width: 100%;
+    padding: 14px 16px;
+    margin: 10px 0 15px 0;
+    border-radius: 14px;
+    border: 1px solid #bebeff;
+    font-size: 15px;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: 0.25s;
+}
+
+input:focus, textarea:focus {
+    border-color: #6a5af9;
+    box-shadow: 0 0 10px rgba(106, 90, 249, 0.4);
+    outline: none;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background: linear-gradient(135deg, #7b5cff, #5a46e8);
+    border: none;
+    padding: 14px 18px;
+    color: white;
+    font-size: 16px;
+    border-radius: 14px;
+    cursor: pointer;
+    margin-top: 8px;
+    width: 100%;
+    transition: transform 0.25s ease, background 0.25s ease;
+    font-weight: 500;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(135deg, #5a46e8, #7b5cff);
+}
+
+button.red {
+    background: linear-gradient(135deg, #ff6b6b, #ff3b3b);
+}
+
+button.red:hover {
+    background: linear-gradient(135deg, #ff3b3b, #ff6b6b);
+}
+
+/* ===== CARDS ===== */
+.card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 22px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    border-left: 6px solid #7b5cff;
+    animation: popIn 0.4s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.book-card {
+    background: linear-gradient(135deg, #ffe8f7, #f3d4ff);
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin: 10px 0;
+    animation: popIn 0.4s ease;
+}
+
+.book-card h4 {
+    color: #7b5cff;
+    margin-bottom: 8px;
+}
+
+.book-card p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* horizontal layout for author + book boxes */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+/* ===== TRENDING AUTHORS SECTION ===== */
+.trending-authors {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    animation: fadeIn 0.9s ease;
+}
+
+.trending-authors h3 {
+    text-align: center;
+    font-size: 22px;
+    color: #5a46e8;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.author-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.author-card {
+    background: linear-gradient(135deg, #e4d9ff, #f7ecff);
+    padding: 15px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.25s ease;
+    animation: popIn 0.4s ease;
+}
+
+.author-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.author-card h4 {
+    margin: 8px 0;
+    color: #5a46e8;
+    font-weight: 600;
+}
+
+.author-card p {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.9); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
